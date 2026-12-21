@@ -1,0 +1,1 @@
+# topluluk-ve-etkinlik-yonetim-platformu
