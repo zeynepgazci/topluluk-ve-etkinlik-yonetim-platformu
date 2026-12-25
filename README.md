@@ -3,8 +3,7 @@
 Manisa Celal Bayar Üniversitesi Yazılım Mühendisliği, Nesneye Yönelik Programlama dersi dönem projesi.
 Konsolda çalışan bir Java uygulamasıdır: öğrenciler topluluklara katılır ve etkinliklere kayıt olur, topluluk yöneticileri etkinlik oluşturup yönetir.
 
-- Kaynak kodlar: [`src/`](src)
-- Sunum rehberi (kod anlatımı, demo senaryosu, soru-cevap): [`SUNUM_REHBERI.md`](SUNUM_REHBERI.md)
+Kaynak kodlar [`src/`](src) klasöründedir.
 
 ## Çalıştırma
 
